@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #1e293b;
+  width: 100%;
+  max-width: 400px;
+  height: 520px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  margin: 0 3px;
+  padding: 8px;
+  background: #334155;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #3b82f6;
+}
+
+.input-box {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  background: #334155;
+  color: white;
+}
+
+#addBtn {
+  margin-left: 10px;
+  width: 45px;
+  border-radius: 12px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 10px;
+}
+
+ul::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+li {
+  background: #334155;
+  padding: 12px;
+  border-radius: 12px;
+  color: white;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+li.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete {
+  background: #ef4444;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 10px;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 20px;
+    border-radius: 16px;
+    height: 85vh;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .tab {
+    font-size: 13px;
+    padding: 7px;
+  }
+
+  input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  #addBtn {
+    width: 40px;
+    font-size: 20px;
+  }
+
+  li {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .delete {
+    padding: 5px 8px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .container {
+    max-width: 450px;
+  }
+}
+@media (min-width: 1200px) {
+  .container {
+    max-width: 420px;
+  }
+}
